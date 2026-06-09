@@ -1,0 +1,6 @@
+{
+  "name": "Acuris AI Platform",
+  "description": "Enterprise-grade UI for Phase 2 AI learning closed-loop: model evaluation, RLHF analytics, model registry, AI provider hub, and dataset export hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
